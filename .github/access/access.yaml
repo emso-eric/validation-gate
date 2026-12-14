@@ -27,13 +27,70 @@ administrators:
   folders: ["*"]
   users:
     - EnocMartinez
+    - TahaElGhadraoui
+
+Azores:
+  folders: ["federation/Azores"]
+  users:
+    - spiel-ifremer
+    - tcarval
 
 Balearic_Sea:
-  # The Balearic Sea regional facility (the OBSEA observatory), and nothing
-  # else. The folder is the facility directory, not the service file: the
-  # federation/ layout mirrors the emso-erddap facility directories, and OBSEA
-  # is the ERDDAP server inside Balearic_Sea, not a facility of its own.
   folders: ["federation/Balearic_Sea"]
   users:
     - enoc-martinez-emso
     - luna-garcia
+
+Black_Sea:
+  folders: ["federation/Black_Sea"]
+  users:
+
+Canary_Islands:
+  folders: ["federation/Canary_Islands"]
+  users:
+    - pablomoniz
+    - Raquel-Suarez
+
+Cretan_Sea:
+  folders: ["federation/Cretan_Sea"]
+  users:
+
+Hellenic_Arc:
+  folders: ["federation/Hellenic_Arc"]
+  users:
+
+Iberian_Margin:
+  folders: ["federation/Iberian_Margin"]
+  users:
+    - pbarata-ipma
+
+Irish_Seas:
+  folders: ["federation/Irish_Seas"]
+  users:
+    - anthoninlize
+
+Ligurian_Sea:
+  folders: ["federation/Ligurian_Sea"]
+  users:
+
+Nordic_Seas:
+  folders: ["federation/Nordic_Seas"]
+  users:
+    - rociocp-hi
+
+South_Adriatic_Sea:
+  folders: ["federation/South_Adriatic_Sea"]
+  users:
+    - framendoza1985-crypto
+    - PlehanSebastian
+
+Western_Ionian_Sea:
+  folders: ["federation/Western_Ionian_Sea"]
+  users:
+    - cfrat74
+
+Western_Mediterranean:
+  folders: ["federation/Western_Mediterranean"]
+  users:
+    - sarapensieri
+
